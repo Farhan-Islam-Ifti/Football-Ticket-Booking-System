@@ -1,6 +1,3 @@
--- Football Ticket Booking System
--- PostgreSQL
-
 DROP TABLE IF EXISTS bookings;
 DROP TABLE IF EXISTS matches;
 DROP TABLE IF EXISTS users;
