@@ -110,3 +110,15 @@ SELECT
 FROM users u
 LEFT JOIN bookings b ON u.user_id = b.user_id
 ORDER BY u.user_id, b.booking_id;
+
+-- Query-6
+SELECT
+    booking_id,
+    match_id,
+    total_cost
+FROM bookings
+WHERE total_cost > (
+    SELECT AVG(total_cost)
+    FROM bookings
+)
+ORDER BY booking_id;
