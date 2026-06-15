@@ -122,3 +122,13 @@ WHERE total_cost > (
     FROM bookings
 )
 ORDER BY booking_id;
+
+-- Query-7
+SELECT
+    match_id,
+    fixture,
+    base_ticket_price
+FROM matches
+ORDER BY base_ticket_price DESC, match_id ASC
+OFFSET 1
+LIMIT 2;
