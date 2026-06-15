@@ -1,0 +1,5 @@
+# ERD and image files — submit separately, not via GitHub
+erd.drawio
+*.png
+*.jpg
+*.jpeg
