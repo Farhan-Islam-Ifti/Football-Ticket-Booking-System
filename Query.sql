@@ -1,3 +1,6 @@
+CREATE DATABASE football_ticket_booking_system;
+\c football_ticket_booking_system;
+
 DROP TABLE IF EXISTS bookings;
 DROP TABLE IF EXISTS matches;
 DROP TABLE IF EXISTS users;
